@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif">
+  <defs>
+    <linearGradient id="hg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1B2A41"/>
+      <stop offset="100%" stop-color="#324A6D"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#7FB3FF"/>
+      <stop offset="100%" stop-color="#A8C7FF"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="320" rx="20" fill="url(#hg)"/>
+
+  <!-- subtle grid dots -->
+  <g fill="#FFFFFF" fill-opacity="0.05">
+    <circle cx="80" cy="60" r="2"/>
+    <circle cx="140" cy="60" r="2"/>
+    <circle cx="200" cy="60" r="2"/>
+    <circle cx="80" cy="120" r="2"/>
+    <circle cx="140" cy="120" r="2"/>
+    <circle cx="200" cy="120" r="2"/>
+    <circle cx="80" cy="180" r="2"/>
+    <circle cx="140" cy="180" r="2"/>
+    <circle cx="200" cy="180" r="2"/>
+    <circle cx="80" cy="240" r="2"/>
+    <circle cx="140" cy="240" r="2"/>
+    <circle cx="200" cy="240" r="2"/>
+  </g>
+
+  <!-- left: wordmark -->
+  <text x="80" y="140" font-size="48" font-weight="700" fill="#FFFFFF" letter-spacing="-1">Antiobescenivatel</text>
+  <text x="80" y="180" font-size="20" font-weight="400" fill="url(#accent)">Антиобесцениватель</text>
+  <text x="80" y="226" font-size="16" fill="#C5D2E5">A Telegram bot that helps you name your work</text>
+  <text x="80" y="248" font-size="16" fill="#C5D2E5">accurately — not louder, not smaller.</text>
+
+  <!-- accent line -->
+  <line x1="80" y1="260" x2="180" y2="260" stroke="url(#accent)" stroke-width="2"/>
+
+  <!-- right: stylized bubble illustration -->
+  <g transform="translate(820, 60)">
+    <!-- crossed-out small bubble -->
+    <rect x="0" y="0" width="240" height="60" rx="14" fill="#FFFFFF" fill-opacity="0.08" stroke="#FFFFFF" stroke-opacity="0.2" stroke-width="1"/>
+    <text x="20" y="38" font-size="14" fill="#FFFFFF" fill-opacity="0.55" font-style="italic">"just wrote a push"</text>
+    <line x1="14" y1="30" x2="226" y2="30" stroke="#FFFFFF" stroke-opacity="0.35" stroke-width="1"/>
+
+    <!-- arrow -->
+    <path d="M 120 76 L 120 100 M 110 92 L 120 100 L 130 92" stroke="url(#accent)" stroke-width="2" fill="none" stroke-linecap="round"/>
+
+    <!-- big professional bubble -->
+    <rect x="-20" y="112" width="320" height="120" rx="16" fill="#FFFFFF"/>
+    <text x="0" y="142" font-size="13" font-weight="700" fill="#3D8BFD">For portfolio</text>
+    <text x="0" y="168" font-size="13" fill="#1A1A1A">Designed a concise product</text>
+    <text x="0" y="186" font-size="13" fill="#1A1A1A">communication for a mobile app,</text>
+    <text x="0" y="204" font-size="13" fill="#1A1A1A">taking into account user context</text>
+    <text x="0" y="222" font-size="13" fill="#1A1A1A">and the intended outcome.</text>
+  </g>
+</svg>

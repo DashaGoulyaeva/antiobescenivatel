@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 1180" width="720" height="1180" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#EEF3F8"/>
+      <stop offset="100%" stop-color="#E5ECF4"/>
+    </linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="2" stdDeviation="3" flood-opacity="0.08"/>
+    </filter>
+  </defs>
+
+  <!-- Phone background -->
+  <rect width="720" height="1180" fill="url(#bg)"/>
+
+  <!-- Status bar -->
+  <rect x="0" y="0" width="720" height="44" fill="#FFFFFF"/>
+  <text x="36" y="28" font-size="16" font-weight="600" fill="#1A1A1A">9:41</text>
+  <circle cx="640" cy="22" r="6" fill="#1A1A1A"/>
+  <circle cx="660" cy="22" r="6" fill="#1A1A1A"/>
+  <rect x="676" y="14" width="22" height="14" rx="3" fill="none" stroke="#1A1A1A" stroke-width="1.5"/>
+  <rect x="679" y="17" width="14" height="8" rx="1" fill="#1A1A1A"/>
+
+  <!-- Chat header -->
+  <rect x="0" y="44" width="720" height="76" fill="#FFFFFF"/>
+  <line x1="0" y1="120" x2="720" y2="120" stroke="#E4E8EC" stroke-width="1"/>
+  <circle cx="78" cy="82" r="22" fill="#5B8DEF"/>
+  <text x="78" y="89" font-size="20" font-weight="700" fill="#FFFFFF" text-anchor="middle">A</text>
+  <text x="116" y="78" font-size="17" font-weight="600" fill="#1A1A1A">Antiobescenivatel</text>
+  <text x="116" y="98" font-size="13" fill="#7A8590">bot · online</text>
+
+  <!-- Date pill -->
+  <rect x="320" y="148" width="80" height="26" rx="13" fill="#C9D2DB"/>
+  <text x="360" y="166" font-size="12" font-weight="500" fill="#FFFFFF" text-anchor="middle">Today</text>
+
+  <!-- User bubble: input -->
+  <g filter="url(#shadow)">
+    <path d="M 230 200 L 670 200 Q 686 200 686 216 L 686 256 Q 686 272 670 272 L 246 272 Q 230 272 230 256 Z" fill="#3D8BFD"/>
+  </g>
+  <text x="254" y="232" font-size="15" fill="#FFFFFF">just wrote a push notification</text>
+  <text x="254" y="254" font-size="15" fill="#FFFFFF">for an app, nothing fancy</text>
+  <text x="650" y="288" font-size="11" fill="#9AA7B3" text-anchor="end">9:42</text>
+
+  <!-- Bot typing indicator -->
+  <g filter="url(#shadow)">
+    <rect x="34" y="312" width="180" height="44" rx="14" fill="#FFFFFF"/>
+  </g>
+  <text x="56" y="340" font-size="14" fill="#5A6772" font-style="italic">Thinking…</text>
+
+  <!-- Bot response bubble -->
+  <g filter="url(#shadow)">
+    <rect x="34" y="380" width="640" height="540" rx="16" fill="#FFFFFF"/>
+  </g>
+
+  <text x="56" y="416" font-size="14" font-weight="700" fill="#3D8BFD">For portfolio</text>
+  <text x="56" y="442" font-size="14" fill="#1A1A1A">Designed a concise product communication</text>
+  <text x="56" y="462" font-size="14" fill="#1A1A1A">for a mobile app, taking into account user</text>
+  <text x="56" y="482" font-size="14" fill="#1A1A1A">context, message timing, channel constraints</text>
+  <text x="56" y="502" font-size="14" fill="#1A1A1A">and the intended behavioral outcome.</text>
+
+  <line x1="56" y1="528" x2="652" y2="528" stroke="#EEF1F4" stroke-width="1"/>
+
+  <text x="56" y="558" font-size="14" font-weight="700" fill="#3D8BFD">For resume</text>
+  <text x="56" y="584" font-size="14" fill="#1A1A1A">Created user-facing product communications</text>
+  <text x="56" y="604" font-size="14" fill="#1A1A1A">for mobile app engagement flows.</text>
+
+  <line x1="56" y1="630" x2="652" y2="630" stroke="#EEF1F4" stroke-width="1"/>
+
+  <text x="56" y="660" font-size="14" font-weight="700" fill="#3D8BFD">Self-worth translation</text>
+  <text x="56" y="686" font-size="14" fill="#1A1A1A">This is not "just a push". It is a compact</text>
+  <text x="56" y="706" font-size="14" fill="#1A1A1A">product decision: what to say, when to say it,</text>
+  <text x="56" y="726" font-size="14" fill="#1A1A1A">and how to make it useful without adding noise</text>
+  <text x="56" y="746" font-size="14" fill="#1A1A1A">to the user's day.</text>
+
+  <text x="56" y="788" font-size="13" fill="#8E99A4" font-style="italic">Tip: adding context (audience, channel,</text>
+  <text x="56" y="808" font-size="13" fill="#8E99A4" font-style="italic">measured outcome) makes the formulation</text>
+  <text x="56" y="828" font-size="13" fill="#8E99A4" font-style="italic">stronger.</text>
+
+  <text x="650" y="900" font-size="11" fill="#9AA7B3" text-anchor="end">9:42</text>
+
+  <!-- Input bar -->
+  <rect x="0" y="1100" width="720" height="80" fill="#FFFFFF"/>
+  <line x1="0" y1="1100" x2="720" y2="1100" stroke="#E4E8EC" stroke-width="1"/>
+  <rect x="60" y="1118" width="540" height="44" rx="22" fill="#F0F3F6"/>
+  <text x="84" y="1145" font-size="14" fill="#9AA7B3">Message</text>
+  <circle cx="640" cy="1140" r="22" fill="#3D8BFD"/>
+  <path d="M 632 1140 L 648 1132 L 648 1148 Z" fill="#FFFFFF"/>
+</svg>
